@@ -1,0 +1,37 @@
+import turtle
+
+# Set up screen
+screen = turtle.Screen()
+
+# Create turtle
+artist = turtle.Turtle()
+artist.speed(5)
+
+# Starting size
+size = 30
+
+# Repeat drawing (ITERATION)
+for i in range(12):
+
+    # Change color using conditionals
+    if i % 2 == 0:
+        artist.color("blue")
+    else:
+        artist.color("green")
+
+    # Draw a square
+    artist.forward(size)
+    artist.right(90)
+    artist.forward(size)
+    artist.right(90)
+    artist.forward(size)
+    artist.right(90)
+    artist.forward(size)
+    artist.right(90)
+
+    # Turn and grow to show movement
+    artist.right(30)
+    size = size + 10
+
+# Keep window open
+screen.mainloop()
